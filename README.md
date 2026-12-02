@@ -1,4 +1,3 @@
-
 # pi-minimal-planner-executor
 
 [![npm package][npm-img]][npm-url]
@@ -17,21 +16,36 @@
 
 ---
 
-TODO: Project Description.
+Minimal plan & execute pattern (Plan -> Execute -> Plan -> Execute -> ...) in Pi like Orchestrator in Antigravity.
+
+Uses only single agent and the context is shared.
 
 ## Installation
 
-```bash
-npm install pi-minimal-planner-executor
+```sh
+pi install npm:pi-minimal-planner-executor
 ```
 
 ## Usage
 
-```ts
-import { myPackage } from 'pi-minimal-planner-executor'
+Toggle with `/planner-executor on` or `/planner-executor off`. The footer displays a `planner-executor` status indicator (`on` / `off`).
 
-myPackage('hello')
-// => 'hello from my package'
+## Configuration
+
+Configure under the `"planner-executor"` key in `~/.pi/agent/settings.json` (or `.pi/settings.json`):
+
+```json
+{
+  "planner-executor": {
+    "forcedReviewThreshold": 30,
+    "systemMessages": {
+      "planExecuteProtocol": "...",
+      "exitPlanMode": "... {{plan}} ...",
+      "planReviewDue": "... {{threshold}} ...",
+      "planReview": "... {{report}} ..."
+    }
+  }
+}
 ```
 
 [build-img]:https://github.com/34j/pi-minimal-planner-executor/actions/workflows/release.yml/badge.svg
