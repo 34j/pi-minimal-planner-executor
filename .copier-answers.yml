@@ -1,0 +1,8 @@
+# Changes here will be overwritten by Copier
+_commit: v1.7.12-296-g1c2168b
+_src_path: gh:34j/create-minimal-package
+create_minimal_package_installation_ids: ''
+github_user: 34j
+project_name: pi-minimal-planner-executor
+setup_github: true
+setup_npm: false
