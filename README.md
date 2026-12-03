@@ -20,6 +20,8 @@ Minimal plan & execute pattern (Plan -> Execute -> Plan -> Execute -> ...) in Pi
 
 Uses only single agent and the context is shared.
 
+![Demo](./images/demo.gif)
+
 ## Installation
 
 ```sh
