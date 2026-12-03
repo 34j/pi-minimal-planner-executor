@@ -1,7 +1,7 @@
 {
   "name": "pi-minimal-planner-executor",
   "type": "module",
-  "version": "0.0.0",
+  "version": "1.0.0",
   "description": "Minimal plan & execute pattern in Pi like Orchestrator in Antigravity (single agent)",
   "author": {
     "name": "34j"
